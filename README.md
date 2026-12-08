@@ -110,11 +110,14 @@ A step-by-step version with all figures is in [`examples/biofilm_demo.ipynb`](ex
 with $`k_1 = 0.3426`$, $`k_2 = 5.3`$, $`k_3 = 4`$, $`k_4 = 2`$, $`k_5 = 30`$, $`G_E = 10`$,
 $`\mathbf{y}(0) = (1, 1, 1)`$, $`t \in [0, 5]`$ h and 1000 samples.
 
-<p align="center">
+| <img src="docs/figures/trajectories_biofilm.png" width="90%"> | <img src="docs/figures/SIM_full_system_solutions_biofilm.png" width="100%"> | <img src="docs/figures/reduced_systems_comparison_biofilm.png" width="90%"> |
+| :-----------------------------------------------------------: | :-------------------------------------------------------------------------: | :-------------------------------------------------------------------------: |
+
+<!-- <p align="center">
 <img src="docs/figures/trajectories_biofilm.png" width="30%">
 <img src="docs/figures/SIM_full_system_solutions_biofilm.png" width="35%">
 <img src="docs/figures/reduced_systems_comparison_biofilm.png" width="30%">
-</p>
+</p> -->
 
 **Step 4 – CSP diagnostics.** Left column: exact Jacobian. Right column: data-driven Krylov Jacobian of the SINDy
 surrogate. Black curves mark the exhausted fast mode. The pointer of mode 1 identifies $`G_i`$ as the fast variable.
@@ -142,10 +145,15 @@ G_i = \frac{k_4}{k_5}\, G_p \left(1 - \frac{k_1 G_E - k_4 - k_2 A}{k_5}\right).
 As in the paper, the identified SIM follows this higher-order SIM (coefficient 0.0635), not the
 leading-order QSSA ($`k_4/k_5 = 0.0667`$).
 
-<p align="center">
+<!-- <p align="center">
 <img src="docs/figures/SIM_reduced_system_solutions_biofilm.png" width="45%">
 <img src="docs/figures/full_systems_comparison_biofilm.png" width="40%">
-</p>
+</p> -->
+
+| <img src="docs/figures/SIM_reduced_system_solutions_biofilm.png" width="100%"> | <img src="docs/figures/full_systems_comparison_biofilm.png" width="90%"> |
+| :----------------------------------------------------------------------------: | :----------------------------------------------------------------------: |
+
+
 
 ---
 
