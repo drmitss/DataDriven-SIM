@@ -1,0 +1,8 @@
+numpy>=1.23
+scipy>=1.10
+sympy>=1.11
+pandas>=1.5
+matplotlib>=3.6
+pysindy>=1.7.5
+# optional - symbolic regression of the SIM exactly as in the paper (needs Julia, installed automatically by PySR)
+# pysr>=0.18

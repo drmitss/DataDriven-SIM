@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "DataDriven-SIM: data-driven identification of slow invariant manifolds and reduced models"
+version: 1.0.0
+authors:
+  - family-names: Manias
+    given-names: Dimitris M.
+  - family-names: Muhammed
+    given-names: Ismaila
+  - family-names: Goussis
+    given-names: Dimitris A.
+  - family-names: Hatzikirou
+    given-names: Haralampos
+repository-code: "https://github.com/drmitss/DataDriven-SIM"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Data-driven framework for invariant manifold identification in multiscale systems"
+  authors:
+    - family-names: Manias
+      given-names: Dimitris M.
+    - family-names: Muhammed
+      given-names: Ismaila
+    - family-names: Goussis
+      given-names: Dimitris A.
+    - family-names: Hatzikirou
+      given-names: Haralampos
+  journal: "PLOS Computational Biology"
+  status: submitted
+  year: 2026

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ddsim"
+version = "1.0.0"
+description = "Data-driven identification of slow invariant manifolds and reduced models of multiscale systems (SINDy + Krylov Jacobian + CSP + regression + weak SINDy)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "Dimitris M. Manias"},
+  {name = "Ismaila Muhammed"},
+  {name = "Dimitris A. Goussis"},
+  {name = "Haralampos Hatzikirou"},
+]
+keywords = ["multiscale", "slow invariant manifold", "computational singular perturbation", "CSP", "SINDy", "model reduction", "systems biology"]
+dependencies = [
+  "numpy>=1.23",
+  "scipy>=1.10",
+  "sympy>=1.11",
+  "pandas>=1.5",
+  "matplotlib>=3.6",
+  "pysindy>=1.7.5",
+]
+
+[project.optional-dependencies]
+pysr = ["pysr>=0.18"]
+notebook = ["jupyter"]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/drmitss/DataDriven-SIM"
+
+[project.scripts]
+ddsim = "ddsim.__main__:main"
+
+[tool.setuptools]
+packages = ["ddsim", "ddsim.models"]
