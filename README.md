@@ -111,8 +111,8 @@ with $`k_1 = 0.3426`$, $`k_2 = 5.3`$, $`k_3 = 4`$, $`k_4 = 2`$, $`k_5 = 30`$, $`
 $`\mathbf{y}(0) = (1, 1, 1)`$, $`t \in [0, 5]`$ h and 1000 samples.
 
 <p align="center">
-<img src="docs/figures/trajectories_biofilm.png" width="32%">
-<img src="docs/figures/SIM_full_system_solutions_biofilm.png" width="30%">
+<img src="docs/figures/trajectories_biofilm.png" width="31%">
+<img src="docs/figures/SIM_full_system_solutions_biofilm.png" width="31%">
 <img src="docs/figures/reduced_systems_comparison_biofilm.png" width="31%">
 </p>
 
@@ -143,8 +143,8 @@ As in the paper, the identified SIM follows this higher-order SIM (coefficient 0
 leading-order QSSA ($`k_4/k_5 = 0.0667`$).
 
 <p align="center">
-<img src="docs/figures/SIM_reduced_system_solutions_biofilm.png" width="40%">
-<img src="docs/figures/full_systems_comparison_biofilm.png" width="32%">
+<img src="docs/figures/SIM_reduced_system_solutions_biofilm.png" width="35%">
+<img src="docs/figures/full_systems_comparison_biofilm.png" width="35%">
 </p>
 
 ---
