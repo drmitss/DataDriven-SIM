@@ -112,7 +112,7 @@ $`\mathbf{y}(0) = (1, 1, 1)`$, $`t \in [0, 5]`$ h and 1000 samples.
 
 <p align="center">
 <img src="docs/figures/trajectories_biofilm.png" width="32%">
-<img src="docs/figures/SIM_full_system_solutions_biofilm.png" width="36%">
+<img src="docs/figures/SIM_full_system_solutions_biofilm.png" width="30%">
 <img src="docs/figures/reduced_systems_comparison_biofilm.png" width="31%">
 </p>
 
